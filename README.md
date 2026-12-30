@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Hey, I'm Nitesh 👋<br><br>💻 Aspiring Software Engineer | AI & Tech Enthusiast<br><br>- 🌱 Exploring **AI, Machine Learning, and Cybersecurity**<br>- 🛠️ Building projects and learning new technologies<br>- 🐧 Linux enthusiast | Arch Linux & Open Source<br>- 🚀 Interested in building technology that makes a difference<br>- 🎯 Always learning, experimenting, and improving.<br><br>### Tech Stack<br>`C` `Python` `HTML` `CSS` `JavaScript` `Git` `Linux`<br><br>### Connect With Me<br>- Email: poudelhardik456@gmail.com<br><br>---<br><br>*"Building, breaking, learning, and building again."*
+# Hey, I'm Nitesh 👋<br><br>💻 Aspiring Software Engineer | AI & Tech Enthusiast<br><br>- 🌱 Exploring **AI, Machine Learning, and Cybersecurity**<br>- 🛠️ Building projects and learning new technologies<br>- 🐧 Linux enthusiast | Arch Linux & Open Source<br>- 🚀 Interested in building technology that makes a difference<br>- 🎯 Always learning, experimenting, and improving.<br><br>### T><br>### Connect With Me<br>- Email: poudelhardik456@gmail.com<br><br>---<br><br>*"Building, breaking, learning, and building again."*
 
 
 ## 🌐 Socials:
